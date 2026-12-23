@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Аспарт Хаус: запустить",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/бэкенд.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
